@@ -27,7 +27,18 @@ Make sure the standard directory structure from the game resources (`...\scripts
 
 ### Запуск / Run
 
+Язык вывода определяется автоматически по локали системы, но при необходимости его можно задать принудительно через флаг `--lang` (`ru` или `en`).
+
+The output language is automatically detected from your system locale, or can be forced using the `--lang` flag (`ru` or `en`).
+
 ```bash
+# Автоопределение языка / Auto-detected language
+python tank_stats.py "\scripts\item_defs\vehicles\germany\G20_Marder_II.xml"
+
+# Принудительный выбор языка / Force specific language
+python tank_stats.py "\scripts\item_defs\vehicles\germany\G20_Marder_II.xml" --lang en
+python tank_stats.py "\scripts\item_defs\vehicles\germany\G20_Marder_II.xml" --lang ru
+```
 python tank_stats.py "\scripts\item_defs\vehicles\germany\G20_Marder_II.xml"
 ```
 
