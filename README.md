@@ -21,9 +21,9 @@ Zero-dependency Python parser for binary vehicle XML files (`PackedSection`, Big
 
 ## Использование / Usage
 
-Убедитесь, что сохранена стандартная структура директорий из ресурсов игры (`...\scripts\item_defs\vehicles\germany\`), чтобы рядом с файлом танка находилась папка `components` (`guns.xml`, `shells.xml`, `engines.xml`, `radios.xml`).
+Убедитесь, что сохранена стандартная структура директорий из ресурсов игры (`...\scripts\item_defs\vehicles\<нация>\`, например `germany`, `ussr`, `usa` и т.д.), чтобы рядом с файлом танка находилась папка `components` (`guns.xml`, `shells.xml`, `engines.xml`, `radios.xml`).
 
-Make sure the standard directory structure from the game resources (`...\scripts\item_defs\vehicles\germany\`) is preserved so that the `components` folder (`guns.xml`, `shells.xml`, `engines.xml`, `radios.xml`) is located next to the vehicle XML file.
+Make sure the standard directory structure from the game resources (`...\scripts\item_defs\vehicles\<nation>\`, e.g. `germany`, `ussr`, `usa`, etc.) is preserved so that the `components` folder (`guns.xml`, `shells.xml`, `engines.xml`, `radios.xml`) is located next to the vehicle XML file.
 
 ### Запуск / Run
 
